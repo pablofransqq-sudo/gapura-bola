@@ -1,0 +1,2 @@
+[functions.shared-gallery]
+verify_jwt = false
